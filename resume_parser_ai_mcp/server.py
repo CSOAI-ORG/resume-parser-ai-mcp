@@ -11,7 +11,7 @@ from collections import defaultdict, Counter
 
 from mcp.server.fastmcp import FastMCP
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 FREE_DAILY_LIMIT = 15
 _usage = defaultdict(list)

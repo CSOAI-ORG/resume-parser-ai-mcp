@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "resume-parser-ai-mcp"
-version = "1.0.8"
+version = "1.0.9"
 readme = "README.md"
 description = "Resume Parser Ai MCP server. Tools: parse resume, extract skills, match job. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-resume-parser-ai-mcp = "server:main"
-resume_parser_ai_mcp = "server:main"
+resume-parser-ai-mcp = "resume_parser_ai_mcp.server:main"
+resume_parser_ai_mcp = "resume_parser_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["resume_parser_ai_mcp"]
