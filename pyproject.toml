@@ -9,7 +9,7 @@ description = "Resume Parser Ai MCP server. Tools: parse resume, extract skills,
 license = {file = "LICENSE"}
 requires-python = ">=3.10"
 authors = [{name = "MEOK AI Labs", email = "nicholas@meok.ai"}]
-dependencies = ["mcp>=1.0.0"]
+dependencies = ["mcp>=1.0.0,<2"]
 keywords = ["mcp", "ai", "meok", "resume", "parser"]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -21,8 +21,7 @@ classifiers = [
 Homepage = "https://meok.ai"
 Repository = "https://github.com/CSOAI-ORG/resume-parser-ai-mcp"
 [tool.hatch.build.targets.wheel]
-packages = ["."]
-only-include = ["server.py", "auth_middleware.py"]
+packages = ["resume_parser_ai_mcp"]
 
 [project.scripts]
 resume-parser-ai-mcp = "resume_parser_ai_mcp.server:main"
